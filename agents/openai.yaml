@@ -1,0 +1,4 @@
+interface:
+  display_name: "掘金 Goldminer"
+  short_description: "追溯人物或公司的首笔收入、客户来源、经营成本与财富积累过程"
+  default_prompt: "用 $goldminer 调查影视飓风从第一笔业务到公司化经营的过程，区分公司收入和创始人所得。"
